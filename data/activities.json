@@ -674,13 +674,7 @@
   "lieu": "Genève",
   "format": "",
   "desc": "",
-  "links": [],
-  "images": [
-   "assets/pratique/vacheron-270/01.jpg",
-   "assets/pratique/vacheron-270/02.jpg",
-   "assets/pratique/vacheron-270/03.jpg",
-   "assets/pratique/vacheron-270/04.jpg"
-  ]
+  "links": []
  },
  {
   "champ": "pratique",
@@ -712,13 +706,7 @@
   "lieu": "Montreux",
   "format": "",
   "desc": "",
-  "links": [],
-  "images": [
-   "assets/pratique/2m2c/01.jpg",
-   "assets/pratique/2m2c/02.jpg",
-   "assets/pratique/2m2c/03.jpg",
-   "assets/pratique/2m2c/04.jpg"
-  ]
+  "links": []
  },
  {
   "champ": "pratique",
@@ -734,14 +722,7 @@
   "lieu": "Etoy",
   "format": "",
   "desc": "",
-  "links": [],
-  "images": [
-   "assets/pratique/parker/01.jpg",
-   "assets/pratique/parker/02.jpg",
-   "assets/pratique/parker/03.jpg",
-   "assets/pratique/parker/04.jpg",
-   "assets/pratique/parker/05.jpg"
-  ]
+  "links": []
  },
  {
   "champ": "pedagogie",
@@ -1229,13 +1210,7 @@
   "lieu": "Genève",
   "format": "",
   "desc": "",
-  "links": [],
-  "images": [
-   "assets/pratique/vacheron-welcome/01.jpg",
-   "assets/pratique/vacheron-welcome/02.jpg",
-   "assets/pratique/vacheron-welcome/03.jpg",
-   "assets/pratique/vacheron-welcome/04.jpg"
-  ]
+  "links": []
  },
  {
   "champ": "pratique",
@@ -1267,12 +1242,7 @@
   "lieu": "Genève",
   "format": "",
   "desc": "",
-  "links": [],
-  "images": [
-   "assets/pratique/johnson-johnson/01.jpg",
-   "assets/pratique/johnson-johnson/02.jpg",
-   "assets/pratique/johnson-johnson/03.jpg"
-  ]
+  "links": []
  },
  {
   "champ": "pratique",
@@ -1288,14 +1258,7 @@
   "lieu": "Zürich",
   "format": "",
   "desc": "",
-  "links": [],
-  "images": [
-   "assets/pratique/jti-ploom/01.jpg",
-   "assets/pratique/jti-ploom/02.jpg",
-   "assets/pratique/jti-ploom/03.jpg",
-   "assets/pratique/jti-ploom/04.jpg",
-   "assets/pratique/jti-ploom/05.jpg"
-  ]
+  "links": []
  },
  {
   "champ": "pratique",
@@ -1589,11 +1552,7 @@
   "images": [
    "assets/pratique/symbiotopia/01.jpg",
    "assets/pratique/symbiotopia/02.jpg",
-   "assets/pratique/symbiotopia/03.jpg",
-   "assets/pratique/symbiotopia/04.jpg",
-   "assets/pratique/symbiotopia/05.jpg",
-   "assets/pratique/symbiotopia/06.jpg",
-   "assets/pratique/symbiotopia/07.jpg"
+   "assets/pratique/symbiotopia/03.jpg"
   ]
  },
  {
@@ -1610,14 +1569,7 @@
   "lieu": "Milan",
   "format": "",
   "desc": "",
-  "links": [],
-  "images": [
-   "assets/pratique/ap-house-milan/01.jpg",
-   "assets/pratique/ap-house-milan/02.jpg",
-   "assets/pratique/ap-house-milan/03.jpg",
-   "assets/pratique/ap-house-milan/04.jpg",
-   "assets/pratique/ap-house-milan/05.jpg"
-  ]
+  "links": []
  },
  {
   "champ": "pratique",
