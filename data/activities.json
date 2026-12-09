@@ -1665,7 +1665,11 @@
   "lieu": "Genève",
   "format": "",
   "desc": "",
-  "links": []
+  "links": [],
+  "images": [
+   "assets/pratique/veyrier/01.jpg",
+   "assets/pratique/veyrier/02.jpg"
+  ]
  },
  {
   "champ": "pratique",
@@ -1697,7 +1701,11 @@
   "lieu": "Lausanne",
   "format": "",
   "desc": "",
-  "links": []
+  "links": [],
+  "images": [
+   "assets/pratique/metamorphose/01.jpg",
+   "assets/pratique/metamorphose/02.jpg"
+  ]
  },
  {
   "champ": "pratique",
@@ -1830,7 +1838,12 @@
   "lieu": "Miabi",
   "format": "",
   "desc": "Projet humanitaire d'école de couture à Miabi en République Démocratique du Congo. Les relations très fortes qu’ils existent entre l’architecture et la couture nous suggèra de développer un projet qui fasse passerelle entre ces deux domaines. Dès lors le projet exprime non pas un simple “complexe éducatif” mais bien une “école de couture”. Le dialogue entre ces deux domaines nous montre que l’architecture peut être plus qu’une simple enveloppe physique mais peut devenir un réel outil pédagogique. Ainsi, on passe d’une école où l’on enseigne la couture à une école qui enseigne la couture.",
-  "links": []
+  "links": [],
+  "images": [
+   "assets/pratique/miabi/01.jpg",
+   "assets/pratique/miabi/02.jpg",
+   "assets/pratique/miabi/03.jpg"
+  ]
  },
  {
   "champ": "pratique",
@@ -1846,7 +1859,12 @@
   "lieu": "Lausanne",
   "format": "",
   "desc": "Production du rapport d'avant-projet de la fondation hospitalière de l'enfance de Lausanne. Le travail consista à organiser, mettre en page et produire un ensemble de schémas explicatifs pour le rapport.",
-  "links": []
+  "links": [],
+  "images": [
+   "assets/pratique/fhel-lausanne/01.jpg",
+   "assets/pratique/fhel-lausanne/02.jpg",
+   "assets/pratique/fhel-lausanne/03.jpg"
+  ]
  },
  {
   "champ": "pratique",
@@ -1885,7 +1903,12 @@
   "lieu": "Dongguan",
   "format": "",
   "desc": "",
-  "links": []
+  "links": [],
+  "images": [
+   "assets/pratique/dongguan-waterfront/01.jpg",
+   "assets/pratique/dongguan-waterfront/02.jpg",
+   "assets/pratique/dongguan-waterfront/03.jpg"
+  ]
  },
  {
   "champ": "pratique",
@@ -1961,7 +1984,11 @@
   "lieu": "Pontorson",
   "format": "",
   "desc": "",
-  "links": []
+  "links": [],
+  "images": [
+   "assets/pratique/pontorson/01.jpg",
+   "assets/pratique/pontorson/02.jpg"
+  ]
  },
  {
   "champ": "pratique",
@@ -1999,7 +2026,12 @@
   "lieu": "Thaïlande",
   "format": "",
   "desc": "",
-  "links": []
+  "links": [],
+  "images": [
+   "assets/pratique/egame-thailand/01.jpg",
+   "assets/pratique/egame-thailand/02.jpg",
+   "assets/pratique/egame-thailand/03.jpg"
+  ]
  },
  {
   "champ": "pratique",
@@ -2137,7 +2169,12 @@
   "lieu": "Lijiang",
   "format": "",
   "desc": "",
-  "links": []
+  "links": [],
+  "images": [
+   "assets/pratique/yunnan/01.jpg",
+   "assets/pratique/yunnan/02.jpg",
+   "assets/pratique/yunnan/03.jpg"
+  ]
  },
  {
   "champ": "pratique",
@@ -2361,7 +2398,11 @@
   "lieu": "Couvrot",
   "format": "",
   "desc": "",
-  "links": []
+  "links": [],
+  "images": [
+   "assets/pratique/couvrot/01.jpg",
+   "assets/pratique/couvrot/02.jpg"
+  ]
  },
  {
   "champ": "pedagogie",
