@@ -1755,8 +1755,13 @@
   "structure": "AETC",
   "lieu": "Mendrisio",
   "format": "",
-  "desc": "",
-  "links": []
+  "desc": "Participation au rendu d'un concours de lycée à Mendrisio. Le travail consista en la production d'une modélisation fine du projet afin d'en extraire une coupe perspective narrative ainsi qu'une série d'images de synthèses. En complément, de nombreuse axonométries et schémas structurels furent produits.",
+  "links": [],
+  "images": [
+   "assets/pratique/mendrisio/01.jpg",
+   "assets/pratique/mendrisio/02.jpg"
+  ],
+  "credit": "Image de synthèse réalisée par une agence tierce ; coupe perspective : Guillaume Helleu."
  },
  {
   "champ": "pratique",
@@ -1771,7 +1776,7 @@
   "structure": "AETC",
   "lieu": "Miabi",
   "format": "",
-  "desc": "",
+  "desc": "Projet humanitaire d'école de couture à Miabi en République Démocratique du Congo. Les relations très fortes qu’ils existent entre l’architecture et la couture nous suggèra de développer un projet qui fasse passerelle entre ces deux domaines. Dès lors le projet exprime non pas un simple “complexe éducatif” mais bien une “école de couture”. Le dialogue entre ces deux domaines nous montre que l’architecture peut être plus qu’une simple enveloppe physique mais peut devenir un réel outil pédagogique. Ainsi, on passe d’une école où l’on enseigne la couture à une école qui enseigne la couture.",
   "links": []
  },
  {
@@ -1787,7 +1792,7 @@
   "structure": "AETC",
   "lieu": "Lausanne",
   "format": "",
-  "desc": "",
+  "desc": "Production du rapport d'avant-projet de la fondation hospitalière de l'enfance de Lausanne. Le travail consista à organiser, mettre en page et produire un ensemble de schémas explicatifs pour le rapport.",
   "links": []
  },
  {
@@ -1803,8 +1808,15 @@
   "structure": "AETC",
   "lieu": "Lausanne",
   "format": "",
-  "desc": "",
-  "links": []
+  "desc": "Développement du deuxième tour du concours pour la futur tour Tilia à Lausanne. Complexe hôtelier multi-programmatique de plus de 35'000m2, le projet comprenait en outre de la partie hôtelière des espaces de coworking, de restaurations, sportifs (escalade, badminton, etc), mais aussi ludiques et commerciales. Construite en structure bois le projet proposait une réelle avancé technique au regard de la construction actuelle.",
+  "links": [],
+  "images": [
+   "assets/pratique/tour-tilia/01.jpg",
+   "assets/pratique/tour-tilia/02.jpg",
+   "assets/pratique/tour-tilia/03.jpg",
+   "assets/pratique/tour-tilia/04.jpg"
+  ],
+  "credit": "Images de synthèse réalisées par une agence tierce."
  },
  {
   "champ": "pratique",
@@ -1835,8 +1847,14 @@
   "structure": "WAU design",
   "lieu": "Zhongshan",
   "format": "",
-  "desc": "",
-  "links": []
+  "desc": "Localisé au cœur d'une usine, ce jardin va se développer au travers de deux objectifs de conception :\n- Emprisonner le sauvage\n- Créer un paysage de lumière\nLe premier contrate avec une présence architecturale extrêmement forte en proposant un espace de nature vierge. Les bâtiments à première vue oppressants, deviennent dès lors protecteurs de ce morceau de territoire intouché. Devant répondre à un besoin de voir le paysage en perpétuelle évolution, une trame de piliers prismiques en verre décomposant la lumière vient créer une vision onirique et multicolore en se posant sur une végétation blanche spécifiquement sélectionnée à cet effet.",
+  "links": [],
+  "images": [
+   "assets/pratique/zhongshan-comfort/01.jpg",
+   "assets/pratique/zhongshan-comfort/02.jpg",
+   "assets/pratique/zhongshan-comfort/03.jpg",
+   "assets/pratique/zhongshan-comfort/04.jpg"
+  ]
  },
  {
   "champ": "pratique",
@@ -1867,8 +1885,14 @@
   "structure": "WAU design",
   "lieu": "Shenzhen",
   "format": "",
-  "desc": "",
-  "links": []
+  "desc": "La Biennale d'architecture de 2019 devait prendre place au sein de la gare de Futian à Shenzhen. Ce lieu rassemblant en son cœur la convergence de l’ensemble des flux de la ville : voiture, bus, métro, train, etc. ; devenait dès lors hautement symbolique du dynamisme de la ville. Dans un second temps le thème proposait cette année : Ascending city nous invitait à penser l’humain, acteur de la ville, face à ses créations technologiques mais aussi à ses rêves les plus fous d’utopies et de dystopies. C’est ainsi qu’émergea une seule et même idée, celle de la LIGNE. Représentant à la fois le vecteur (force et mouvement physique de la ville), et la flèche du temps représentant la chronologie et le futur des acteurs de cette même ville. Le projet exprime cette linéarité au travers de trois axes majeurs. Ces derniers symbolisent tout autant l’infinité des possibles, que la vitalité de l’avenir. Trois thématiques spatiales sont développées dans chacun de ces lieux :\n- Toward Dreams\n- Toward Technology\n- Toward Nature\nChaque espace de la biennale propose un design emprunté à l’imaginaire de la science-fiction ou de la théâtralisation.",
+  "links": [],
+  "images": [
+   "assets/pratique/biennale-shenzhen/01.jpg",
+   "assets/pratique/biennale-shenzhen/02.jpg",
+   "assets/pratique/biennale-shenzhen/03.jpg",
+   "assets/pratique/biennale-shenzhen/04.jpg"
+  ]
  },
  {
   "champ": "pratique",
@@ -1899,8 +1923,14 @@
   "structure": "Personnel",
   "lieu": "Rennes",
   "format": "",
-  "desc": "",
-  "links": []
+  "desc": "Situé dans un lotissement de résidences préfabriquées des années 70, cet appartement souffrait d'un sur-cloisonnement et d'un manque important de lumière naturelle. Une forte réduction des partitions existantes ainsi que l'installation d'un ensemble d’alcôves sur la longueur de l'espace permit de revitaliser une entrée jusqu'alors non utilisée, tout en homogénéisant visuellement la perception de l'espace.",
+  "links": [],
+  "images": [
+   "assets/pratique/rennes-gayeulles/01.jpg",
+   "assets/pratique/rennes-gayeulles/02.jpg",
+   "assets/pratique/rennes-gayeulles/03.jpg",
+   "assets/pratique/rennes-gayeulles/04.jpg"
+  ]
  },
  {
   "champ": "pratique",
@@ -1931,8 +1961,11 @@
   "structure": "Personnel",
   "lieu": "Rennes",
   "format": "",
-  "desc": "",
-  "links": []
+  "desc": "Petit projet d’aménagement de l’espace d’entrée des bureaux de l’agence de graphisme YAM, située dans un immeuble ancien du centre ville de Rennes.",
+  "links": [],
+  "images": [
+   "assets/pratique/rennes-yam/01.jpg"
+  ]
  },
  {
   "champ": "pedagogie",
@@ -2066,8 +2099,13 @@
   "structure": "WAU design",
   "lieu": "Shenzhen",
   "format": "",
-  "desc": "",
-  "links": []
+  "desc": "Ce projet d'aménagement des extérieurs et rez-de-chaussés se fit indépendamment du projet global de reconstruction intégrale de l'école. Accueillant 1600 élèves, le projet consista à ne pas se focaliser sur les espaces extérieurs mais à intégrer les rez-de-chaussés afin de concevoir une \"super grille\" pouvant recevoir l'ensemble des fonctions nécessaires à servir les enfants dans leur temps de récréation. Celle-ci se compose d'un pavage en béton gris de 50 et 100 cm avec des inserts en granit rouge et blanc afin de créer un ensemble divers de jeux mais également de nombreux supports éducatifs. Parmi lesquels on pourra citer :\n- grandes dates de l'histoire\n- personnages illustres\n- montagnes et rivières de Chine\n- problèmes mathématiques\n- constellations astrologiques\n- parcours sportif\n- tables de multiplication - horloge solaire\n- etc",
+  "links": [],
+  "images": [
+   "assets/pratique/meili-school/01.jpg",
+   "assets/pratique/meili-school/02.jpg",
+   "assets/pratique/meili-school/03.jpg"
+  ]
  },
  {
   "champ": "pratique",
@@ -2082,8 +2120,13 @@
   "structure": "WAU design",
   "lieu": "Shenzhen",
   "format": "",
-  "desc": "",
-  "links": []
+  "desc": "Ce projet de passerelle piétonne s'installe dans un grand plan urbain de la ville afin de multiplier les franchissements piétons au-dessus des boulevards de la ville. Contrainte par le passage souterrain du métro, la passerelle prend une forme anguleuse pour éviter aux piles de se trouver au dessus de son passage. Structurellement, les parois et couvertures se comportent comme une super poutre treillis permettant un grand franchissement jusqu'à 90m. Par ailleurs la hauteur de la paroi faisant face au boulevard va progressivement se réduire passant de 2,5 m à 1,2 m offrant ainsi une vue dégagée sur le paysage urbain.",
+  "links": [],
+  "images": [
+   "assets/pratique/binhai-bridge/01.jpg",
+   "assets/pratique/binhai-bridge/02.jpg",
+   "assets/pratique/binhai-bridge/03.jpg"
+  ]
  },
  {
   "champ": "pratique",
@@ -2098,8 +2141,15 @@
   "structure": "WAU design",
   "lieu": "Ningbo",
   "format": "",
-  "desc": "",
-  "links": []
+  "desc": "Proposition de parc dédié au repos des utilisateurs d'un complexe universitaire. Affirmant une intervention minimale sur le site, le projet offre aux visiteurs une promenade paysagère diversifiée. Partant d'une grande pelouse ouverte, rappelant les steppes, le parcours s'enfonce progressivement dans une vallée verdoyante, offrant ainsi ombre et fraîcheur. La promenade se termine sur un \"delta\" offrant aux visiteurs une expérience relaxante au bord de la rivière. Sur les \"flancs\" du \"Canyon\" se trouve une maison de thé. Au fond, des \"salles d'activités\" arborées offrent aux visiteurs des espaces pour pratiquer des sports et diverses activités à l'ombre du soleil.",
+  "links": [],
+  "images": [
+   "assets/pratique/ningbo-fotile/01.jpg",
+   "assets/pratique/ningbo-fotile/02.jpg",
+   "assets/pratique/ningbo-fotile/03.jpg",
+   "assets/pratique/ningbo-fotile/04.jpg",
+   "assets/pratique/ningbo-fotile/05.jpg"
+  ]
  },
  {
   "champ": "pratique",
@@ -2115,7 +2165,11 @@
   "lieu": "Shenzhen",
   "format": "",
   "desc": "",
-  "links": []
+  "links": [],
+  "images": [
+   "assets/pratique/juke-shenzhen/01.jpg",
+   "assets/pratique/juke-shenzhen/02.jpg"
+  ]
  },
  {
   "champ": "pratique",
@@ -2131,7 +2185,12 @@
   "lieu": "Hvar",
   "format": "",
   "desc": "",
-  "links": []
+  "links": [],
+  "images": [
+   "assets/pratique/hvar/01.jpg",
+   "assets/pratique/hvar/02.jpg",
+   "assets/pratique/hvar/03.jpg"
+  ]
  },
  {
   "champ": "pratique",
@@ -2147,7 +2206,12 @@
   "lieu": "Paris",
   "format": "",
   "desc": "",
-  "links": []
+  "links": [],
+  "images": [
+   "assets/pratique/gare-pleyel/01.jpg",
+   "assets/pratique/gare-pleyel/02.jpg",
+   "assets/pratique/gare-pleyel/03.jpg"
+  ]
  },
  {
   "champ": "pratique",
@@ -2162,8 +2226,14 @@
   "structure": "AC&T",
   "lieu": "Champillon",
   "format": "",
-  "desc": "",
-  "links": []
+  "desc": "Situé à Champillon, l'hôtel Royal Champagne, réalisé par l'agence d'architecture Giovanni PACE, se positionne pour une clientèle de luxe. Le projet paysager associé tente de s'inscrire dans les caractéristiques géographiques et paysagères de la région champenoise. C’est ainsi qu’apparaît une déclinaison autour du paysage des vignes en utilisant des haies de charmilles ou de houx crénelé.",
+  "links": [],
+  "images": [
+   "assets/pratique/royal-champagne/01.jpg",
+   "assets/pratique/royal-champagne/02.jpg",
+   "assets/pratique/royal-champagne/03.jpg",
+   "assets/pratique/royal-champagne/04.jpg"
+  ]
  },
  {
   "champ": "pratique",
@@ -2194,8 +2264,14 @@
   "structure": "Personnel",
   "lieu": "Rennes",
   "format": "",
-  "desc": "",
-  "links": []
+  "desc": "Cet appartement familial de 150m2 situé près du parc Oberthür à Rennes s’installe au 7e étage d’un immeuble des années 50. Auparavant occupé par un couple avec deux enfants, le projet consista principalement à redistribuer et réorganiser l’espace afin qu’il corresponde mieux aux usages d’un couple seul. La démolition de multiples cloisons et section d'un mur porteur permit d’ouvrir l’espace et d’offrir de nouvelles vues traversantes. L’ensemble des éléments de rangements fut dessiné sur mesures et réalisé en bouleau multiplis.",
+  "links": [],
+  "images": [
+   "assets/pratique/rennes-150/01.jpg",
+   "assets/pratique/rennes-150/02.jpg",
+   "assets/pratique/rennes-150/03.jpg",
+   "assets/pratique/rennes-150/04.jpg"
+  ]
  },
  {
   "champ": "pratique",
@@ -2210,8 +2286,13 @@
   "structure": "AC&T",
   "lieu": "Verzenay",
   "format": "",
-  "desc": "",
-  "links": []
+  "desc": "Après la rénovation de la place et rue des Gadons, la ville de Verzenay réitère le processus avec la place de la mairie et l'ensemble des rues qui lui sont adjacentes. La création d'un emmarchement permet de récupérer un fort nivellement entre le perron de la mairie et le bas de la place. L'ensemble fut réalisé en granit avec trois finitions de surface différentes ainsi qu'un habillage des nez de marches en acier corten.",
+  "links": [],
+  "images": [
+   "assets/pratique/verzenay/01.jpg",
+   "assets/pratique/verzenay/02.jpg",
+   "assets/pratique/verzenay/03.jpg"
+  ]
  },
  {
   "champ": "pratique",

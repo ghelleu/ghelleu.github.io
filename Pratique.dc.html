@@ -30,7 +30,7 @@
     .prat-exp { padding-left: 0 !important; }
     .exp-grid { grid-template-columns: 1fr !important; }
     .exp-grid > div { grid-column: auto !important; }
-    .prat-gallery { grid-template-columns: repeat(2, 1fr) !important; }
+    .prat-gallery { columns: 2 !important; }
     footer { flex-direction: column !important; align-items: flex-start !important; gap: 14px !important; }
     footer > div { width: auto !important; max-width: 100% !important; }
     footer a, footer span { text-align: left !important; }
@@ -84,20 +84,23 @@
                   <div class="exp-grid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;">
                     <div style="grid-column: span 3;">
                       <sc-if value="{{ row.hasDesc }}" hint-placeholder-val="{{ false }}">
-                        <p style="margin: 0 0 18px; font-size: 24px; font-weight: 400; line-height: 1.5; color: var(--ink, #000); text-wrap: pretty;">{{ row.desc }}</p>
+                        <p style="margin: 0 0 18px; font-size: 24px; font-weight: 400; line-height: 1.5; color: var(--ink, #000); text-wrap: pretty; white-space: pre-line;">{{ row.desc }}</p>
                       </sc-if>
                       <div style="display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 14px; margin-bottom: 22px;">
                         <sc-for list="{{ row.meta }}" as="mm" hint-placeholder-count="2">
                           <span style="display: inline-flex; gap: 8px;"><span style="text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted, #787878);">{{ mm.k }}</span><span style="color: var(--ink, #000);">{{ mm.v }}</span></span>
                         </sc-for>
                       </div>
-                      <div class="prat-gallery" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;">
-                        <sc-for list="{{ row.gallery }}" as="g" hint-placeholder-count="3">
-                          <div style="width: 100%; aspect-ratio: 4 / 3; background: var(--preview, #e6e5e2); overflow: hidden;">
-                            <image-slot id="{{ g.id }}" shape="rect" placeholder=" "></image-slot>
-                          </div>
-                        </sc-for>
-                      </div>
+                      <sc-if value="{{ row.hasGallery }}" hint-placeholder-val="{{ false }}">
+                        <div class="prat-gallery" style="columns: 3 260px; column-gap: 12px;">
+                          <sc-for list="{{ row.gallery }}" as="g" hint-placeholder-count="3">
+                            <a href="{{ g.src }}" target="_blank" rel="noopener" style="display: block; break-inside: avoid; margin: 0 0 12px; background: var(--preview, #e6e5e2);"><img src="{{ g.src }}" alt="{{ g.alt }}" loading="lazy" style="display: block; width: 100%; height: auto;"></a>
+                          </sc-for>
+                        </div>
+                      </sc-if>
+                      <sc-if value="{{ row.hasCredit }}" hint-placeholder-val="{{ false }}">
+                        <div style="margin-top: 4px; font-size: 13px; color: var(--muted, #787878);">{{ row.credit }}</div>
+                      </sc-if>
                       <sc-if value="{{ row.link }}" hint-placeholder-val="{{ false }}">
                         <div style="margin-top: 16px; font-size: 15px;"><a href="{{ row.link }}" target="_blank" style="border-bottom: 1px solid var(--ink, #000);">{{ readMore }}</a></div>
                       </sc-if>
@@ -184,7 +187,9 @@ class Component extends DCLogic {
         title: it.title, place: it.lieu || '—', date: it.date || '',
         desc, hasDesc: !!desc, link,
         meta,
-        gallery: [1, 2, 3].map(n => ({ id: 'prat-' + i + '-' + n })),
+        gallery: (it.images || []).map((src, n) => ({ src, alt: it.title + ' ' + (n + 1) })),
+        hasGallery: !!(it.images && it.images.length),
+        credit: it.credit || '', hasCredit: !!it.credit,
         open,
         mark: open ? '–' : '+',
         markStyle: { color: 'var(--muted, #787878)', fontWeight: 400, transition: 'color 0.15s' },
