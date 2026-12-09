@@ -10,7 +10,7 @@
 <helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&amp;family=Inter:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
 <style>
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; }
@@ -18,9 +18,7 @@
   a { color: inherit; text-decoration: none; }
   a:hover { color: inherit; }
   @keyframes riseIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
-  .tile { position: relative; display: block; overflow: hidden; }
-  .tile-ov { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.22s ease; pointer-events: none; }
-  .tile:hover .tile-ov { opacity: 1; }
+  .bio u, .bio a { text-decoration: underline; text-underline-offset: 3px; }
   @media (max-width: 900px) { .hdr-right { display: none !important; } }
   @media (max-width: 760px) {
     header { flex-wrap: wrap !important; gap: 10px 18px !important; }
@@ -33,7 +31,7 @@
   }
   @media (max-width: 760px) {
     h1 { font-size: clamp(22px, 7vw, 44px) !important; }
-    .mrow { flex-direction: column !important; }
+    .bio { min-width: 0 !important; }
   }
 </style>
 </helmet>
@@ -62,40 +60,26 @@
       <h1 style="margin: 0; flex: 1; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 500; font-size: clamp(44px, 6.25vw, 120px); line-height: 1.05; letter-spacing: -0.01em; color: var(--ink, #000); text-wrap: nowrap;">Digital&nbsp;Research,<br>Technological&nbsp;Pedagogy,<br>Creative&nbsp;Practice.</h1>
     </section>
 
-    <!-- project mosaic -->
-    <section style="display: flex; flex-direction: column; gap: 20px;">
-      <!-- row 1 -->
-      <div class="mrow" style="display: flex; flex-direction: row; gap: 20px; align-items: flex-start;">
-        <a class="tile" href="Recherche-Iconophagy.dc.html" style="flex: 1247; min-width: 0; aspect-ratio: 1247 / 796; background: var(--preview, #e6e5e2);">
-          <image-slot id="home-mosaic-1" shape="rect" placeholder=" " src="assets/foodporn-thumb.png"></image-slot>
-          <div class="tile-ov" style="background: var(--chip, rgba(255,255,255,0.82));"><span style="font-size: clamp(16px, 1.6vw, 28px); color: var(--ink, #000); text-align: center; padding: 0 24px;">From Foodporn to Iconophagy →</span></div>
-        </a>
-        <a class="tile" href="Recherche-TotalRecord.dc.html" style="flex: 613; min-width: 0; aspect-ratio: 613 / 497; background: var(--preview, #e6e5e2);">
-          <image-slot id="home-mosaic-2" shape="rect" placeholder=" " src="assets/ph-03.jpg"></image-slot>
-          <div class="tile-ov" style="background: var(--chip, rgba(255,255,255,0.82));"><span style="font-size: clamp(16px, 1.6vw, 28px); color: var(--ink, #000); text-align: center; padding: 0 24px;">Total Record →</span></div>
-        </a>
+    <!-- bio -->
+    <section style="padding-bottom: 40px;">
+      <div class="bio" style="max-width: 1405px; display: flex; flex-direction: column; gap: 28px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: clamp(26px, 2.08vw, 40px); line-height: 1.4; color: var(--ink, #000);">
+        <sc-if value="{{ isFr }}" hint-placeholder-val="{{ true }}">
+          <p style="margin: 0;">Guillaume Helleu est architecte de formation et enseignant-chercheur à la HEAD – Genève, où il développe une activité pédagogique et critique autour des mutations contemporaines du design et de l’architecture à l’ère des technologies émergentes (IA générative, blockchain, métavers).</p>
+          <p style="margin: 0;">Il enseigne trois cours principaux à la HEAD : <a href="Pedagogie.dc.html">Proof-of-Punk</a>, un séminaire transdisciplinaire consacré aux imaginaires technologiques (Web3, IA, gaming) et à leurs enjeux esthétiques et politiques ; <a href="Pedagogie.dc.html">Architectural Latent Space</a>, un atelier intensif sur l’image synthétique en architecture et ses dimensions critiques, narratives et stylistiques  ; et <a href="Pedagogie.dc.html">Créativités artificielles</a>, un cours transversal combinant théorie et pratique, permettant aux étudiants de développer une compréhension critique et expérimentale des IA génératives. Il intervient également dans deux CAS à la HEG Genève, l’un consacré aux collections d’art, l’autre aux crypto-actifs, ainsi qu’à l’ISFB (Institut Supérieur de Formation Bancaire), où il accompagne des professionnels sur les mutations technologiques et culturelles liées à la blockchain.</p>
+          <p style="margin: 0;">Il a participé à plusieurs projets de recherche, notamment <u>Cryptokit.ch</u>, une cartographie sémantique destinée à faciliter la compréhension des technologies Web3, et <u>Play-to-Learn</u>, un programme expérimental explorant les ponts entre sciences humaines et jeux vidéo, avec une attention particulière portée aux formats hybrides de transmission du savoir.</p>
+          <p style="margin: 0;">Ses recherches croisent expérimentation visuelle, analyse critique et production éditoriale. Il est l’auteur de <u>Exercices de création artificielle</u>, un manuel libre de droits proposant une série d’exercices pour intégrer l’IA générative dans l’enseignement artistique ; de <a href="Recherche.dc.html">Total Record</a>, un article sur les protocoles blockchain face au post-capitalisme ; et de <a href="Recherche.dc.html">Singulariser le multiple</a>, un essai critique sur les formes d’unicité dans les environnements numériques.</p>
+          <p style="margin: 0;">En 2022, il cofonde avec Christophe d’Aubert le studio Hint3rland, laboratoire de recherche appliquée aux technologies émergentes, dont les travaux portent aujourd’hui sur les médias synthétiques produits par des systèmes agentiques. Cette recherche nourrit une activité de conseil en agentisation : le studio accompagne entreprises et institutions dans l’intégration d’agents IA au sein de leurs outils et de leurs flux de travail, et forme leurs équipes à ces usages. Hint3rland développe également <a href="https://dadaland.ai/" target="_blank" rel="noopener">Dadaland</a>, une plateforme d’IA générative conçue comme un canvas nodal : des modèles d’image, de vidéo, de son, de texte et de 3D s’y branchent sur une même toile, chaque sortie alimentant la suivante. Ouverte en version beta, la plateforme est déjà utilisée en école d’art et en entreprise.</p>
+          <p style="margin: 0;">Enfin, il poursuit une pratique appliquée à la croisée du design narratif, de l’architecture et des technologies interactives. Il est notamment à l’origine du projet <a href="Pratique.dc.html">Symbiotopia</a>, un dispositif hybride et expérientiel conçu pour l’hôpital des enfants des HUG, articulant récit, interface et espace construit. De janvier 2025 à février 2026, il a travaillé comme concepteur-narrateur sur le projet du <a href="Pratique.dc.html">Portail des Nations</a>, une expérience de médiation immersive autour du multilatéralisme à Genève. Il est aujourd’hui chef de projet et directeur créatif de <a href="https://deck-presentation.com/mag/" target="_blank" rel="noopener">Magnetic</a>, une association genevoise qui relie recherche et création dans le champ des arts et du design. Son premier projet, <a href="https://tourdespossibles.ch/" target="_blank" rel="noopener">La Tour des Possibles</a>, une tour lumineuse participative qui recueille les vœux des visiteurs, sera installée au festival <a href="https://www.geneve.ch/themes/environnement-urbain-espaces-verts/installations-ephemeres/geneva" target="_blank" rel="noopener">Geneva Lux</a> en janvier 2027. Depuis décembre 2025, il est président de <a href="https://progressgeneve.ch/" target="_blank" rel="noopener">Progress</a>, association genevoise de formation continue aux métiers de l’audiovisuel hébergée par <a href="https://downtownstudio.ch/" target="_blank" rel="noopener">Downtown Studio</a>, qui ouvrira en 2027 Progress AI, un programme de formation à l’IA appliquée à la création cinématographique.</p>
+        </sc-if>
+        <sc-if value="{{ isEn }}" hint-placeholder-val="{{ false }}">
+          <p style="margin: 0;">Guillaume Helleu is a former architect and a lecturer-researcher at HEAD – Geneva, where he develops a pedagogical and critical practice around the contemporary transformations of design and architecture in the era of emerging technologies (generative AI, blockchain, metaverse).</p>
+          <p style="margin: 0;">He teaches three main courses at HEAD: <a href="Pedagogie.dc.html">Proof-of-Punk</a>, a transdisciplinary seminar exploring technological imaginaries (Web3, AI, gaming) and their aesthetic and political implications; <a href="Pedagogie.dc.html">Architectural Latent Space</a>, an intensive studio focused on synthetic imagery in architecture and its critical, narrative, and stylistic dimensions; and <a href="Pedagogie.dc.html">Créativités artificielles</a>, a transversal course combining theory and hands-on experimentation, giving students tools to engage critically and creatively with generative AI. He also teaches in two CAS programs at HEG Geneva—one focused on art collections, the other on crypto-assets—as well as at ISFB (Institut Supérieur de Formation Bancaire), where he supports professionals navigating technological and cultural shifts related to blockchain.</p>
+          <p style="margin: 0;">He has contributed to several research projects, including <u>Cryptokit.ch</u>, a semantic mapping tool designed to demystify Web3 technologies, and <u>Play-to-Learn</u>, an experimental program exploring intersections between the humanities and video game culture, with a particular focus on hybrid formats for knowledge dissemination.</p>
+          <p style="margin: 0;">His research combines visual experimentation, critical analysis, and editorial production. He is the author of <u>Exercices de création artificielle</u>, an open-access manual offering practical exercises to integrate generative AI into art education; <a href="Recherche.dc.html">Total Record</a>, an article examining blockchain protocols in a post-capitalist context; and <a href="Recherche.dc.html">Singulariser le multiple</a>, a critical essay on the concept of uniqueness within digital environments.</p>
+          <p style="margin: 0;">In 2022, he and Christophe d’Aubert co-founded Hint3rland, an applied research studio for emerging technologies whose current work focuses on synthetic media produced by agentic systems. This research feeds a consulting practice in agentisation: the studio supports companies and institutions in integrating AI agents into their tools and workflows, and trains their teams in these uses. Hint3rland also develops <a href="https://dadaland.ai/" target="_blank" rel="noopener">Dadaland</a>, a generative AI platform designed as a node-based canvas where image, video, sound, text, and 3D models plug into a single workspace, each output feeding the next. Now in beta, the platform is already used in art education and in business.</p>
+          <p style="margin: 0;">In parallel, he develops an applied practice at the intersection of narrative design, architecture, and interactive technologies. He is the author of <a href="Pratique.dc.html">Symbiotopia</a>, a hybrid experiential project designed for the HUG Children’s Hospital, merging storytelling, interface, and built space. From January 2025 to February 2026, he worked as a narrative designer on the <a href="Pratique.dc.html">Portail des Nations</a>, an immersive mediation experience focused on multilateralism in Geneva. He is currently project lead and creative director of <a href="https://deck-presentation.com/mag/?lang=en" target="_blank" rel="noopener">MAGNETIC</a>, a Geneva association connecting research and creation in the arts and design. Its first project, <a href="https://tourdespossibles.ch/" target="_blank" rel="noopener">La Tour des Possibles</a>, a participatory light tower that gathers visitors’ wishes, will be installed at the <a href="https://www.geneve.ch/en/themes/urban-environment-green-areas/temporary-installations/geneva" target="_blank" rel="noopener">Geneva Lux</a> festival in January 2027. Since December 2025, he has been president of <a href="https://progressgeneve.ch/" target="_blank" rel="noopener">Progress</a>, a Geneva association for continuing education in the audiovisual professions hosted by <a href="https://downtownstudio.ch/" target="_blank" rel="noopener">Downtown Studio</a>, which will launch Progress AI in 2027, a training program on AI applied to filmmaking.</p>
+        </sc-if>
       </div>
-      <!-- row 2 -->
-      <a class="tile" href="Recherche-ALS.dc.html" style="width: 100%; aspect-ratio: 1880 / 921; background: var(--preview, #e6e5e2);">
-        <image-slot id="home-mosaic-3" shape="rect" placeholder=" " src="assets/ph-07.jpg"></image-slot>
-        <div class="tile-ov" style="background: var(--chip, rgba(255,255,255,0.82));"><span style="font-size: clamp(16px, 1.6vw, 28px); color: var(--ink, #000); text-align: center; padding: 0 24px;">Architectural Latent Style →</span></div>
-      </a>
-      <!-- row 3 -->
-      <div class="mrow" style="display: flex; flex-direction: row; gap: 20px; align-items: flex-start;">
-        <a class="tile" href="Pedagogie-PoP.dc.html" style="flex: 613; min-width: 0; aspect-ratio: 613 / 1171; background: var(--preview, #e6e5e2);">
-          <image-slot id="home-mosaic-4" shape="rect" placeholder=" " src="assets/ph-01.gif"></image-slot>
-          <div class="tile-ov" style="background: var(--chip, rgba(255,255,255,0.82));"><span style="font-size: clamp(16px, 1.6vw, 28px); color: var(--ink, #000); text-align: center; padding: 0 24px;">Proof-of-Punk →</span></div>
-        </a>
-        <a class="tile" href="Pedagogie-Creativites.dc.html" style="flex: 1247; min-width: 0; aspect-ratio: 1247 / 775; background: var(--preview, #e6e5e2);">
-          <image-slot id="home-mosaic-5" shape="rect" placeholder=" " src="assets/ph-09.png"></image-slot>
-          <div class="tile-ov" style="background: var(--chip, rgba(255,255,255,0.82));"><span style="font-size: clamp(16px, 1.6vw, 28px); color: var(--ink, #000); text-align: center; padding: 0 24px;">Créativités artificielles →</span></div>
-        </a>
-      </div>
-      <!-- row 4 -->
-      <a class="tile" href="Index.dc.html" style="width: 100%; aspect-ratio: 1880 / 921; background: var(--preview, #e6e5e2);">
-        <image-slot id="home-mosaic-6" shape="rect" placeholder=" " src="assets/ph-04.png"></image-slot>
-        <div class="tile-ov" style="background: var(--chip, rgba(255,255,255,0.82));"><span style="font-size: clamp(16px, 1.6vw, 28px); color: var(--ink, #000); text-align: center; padding: 0 24px;">Play-to-Learn →</span></div>
-      </a>
     </section>
 
     <!-- footer -->
@@ -126,10 +110,10 @@ class Component extends DCLogic {
       if (theme === 'light' || theme === 'dark') patch.theme = theme;
       if (Object.keys(patch).length) this.setState(patch);
     } catch (e) {}
-    import('./image-slot.js').catch(() => {});
   }
   setLang(v) { try { localStorage.setItem('gh-lang', v); } catch (e) {} this.setState({ lang: v }); }
   setTheme(v) { try { localStorage.setItem('gh-theme', v); } catch (e) {} this.setState({ theme: v }); }
+  get isFr() { return this.state.lang !== 'en'; }
 
   get pal() {
     return this.state.theme === 'dark'
@@ -140,8 +124,8 @@ class Component extends DCLogic {
   buildNav() {
     const p = this.pal;
     const items = this.state.lang === 'fr'
-      ? [['À propos', 'About.dc.html'], ['Recherche', 'Recherche.dc.html'], ['Pédagogie', 'Pedagogie.dc.html'], ['Pratique', 'Pratique.dc.html'], ['Index', 'Index.dc.html']]
-      : [['About', 'About.dc.html'], ['Research', 'Recherche.dc.html'], ['Pedagogy', 'Pedagogie.dc.html'], ['Practice', 'Pratique.dc.html'], ['Index', 'Index.dc.html']];
+      ? [['Recherche', 'Recherche.dc.html'], ['Pédagogie', 'Pedagogie.dc.html'], ['Pratique', 'Pratique.dc.html'], ['Index', 'Index.dc.html']]
+      : [['Research', 'Recherche.dc.html'], ['Pedagogy', 'Pedagogie.dc.html'], ['Practice', 'Pratique.dc.html'], ['Index', 'Index.dc.html']];
     return items.map(([label, href]) => ({
       label, href,
       style: { fontSize: 'clamp(13px, 1.25vw, 24px)', fontWeight: 400, lineHeight: 1.4, whiteSpace: 'nowrap', color: p.ink }
@@ -157,6 +141,7 @@ class Component extends DCLogic {
         '--ink': p.ink, '--muted': p.muted, '--bg': p.bg, '--preview': p.preview, '--chip': p.chip
       },
       navItems: this.buildNav(),
+      isFr: this.isFr, isEn: !this.isFr,
       inkHover: { color: p.muted },
       ctrlStyle: { fontFamily: "'Inter', sans-serif", fontSize: 'clamp(13px, 1.25vw, 24px)', fontWeight: 400, lineHeight: 1.4, background: 'transparent', border: 'none', padding: 0, cursor: 'pointer', color: p.ink, whiteSpace: 'nowrap' },
       toggleLang: () => this.setLang(this.state.lang === 'fr' ? 'en' : 'fr'),

@@ -158,11 +158,11 @@ class Component extends DCLogic {
   buildNav() {
     const p = this.pal;
     const items = this.isFr
-      ? [['À propos', 'About.dc.html'], ['Recherche', 'Recherche.dc.html'], ['Pédagogie', 'Pedagogie.dc.html'], ['Pratique', 'Pratique.dc.html'], ['Index', 'Index.dc.html']]
-      : [['About', 'About.dc.html'], ['Research', 'Recherche.dc.html'], ['Pedagogy', 'Pedagogie.dc.html'], ['Practice', 'Pratique.dc.html'], ['Index', 'Index.dc.html']];
+      ? [['Recherche', 'Recherche.dc.html'], ['Pédagogie', 'Pedagogie.dc.html'], ['Pratique', 'Pratique.dc.html'], ['Index', 'Index.dc.html']]
+      : [['Research', 'Recherche.dc.html'], ['Pedagogy', 'Pedagogie.dc.html'], ['Practice', 'Pratique.dc.html'], ['Index', 'Index.dc.html']];
     return items.map(([label, href], i) => ({
       label, href,
-      style: { fontSize: 'clamp(13px, 1.25vw, 24px)', fontWeight: 400, lineHeight: 1.4, whiteSpace: 'nowrap', color: p.ink, textDecoration: i === 3 ? 'underline' : 'none', textUnderlineOffset: '4px' }
+      style: { fontSize: 'clamp(13px, 1.25vw, 24px)', fontWeight: 400, lineHeight: 1.4, whiteSpace: 'nowrap', color: p.ink, textDecoration: i === 2 ? 'underline' : 'none', textUnderlineOffset: '4px' }
     }));
   }
 
